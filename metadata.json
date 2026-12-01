@@ -1,0 +1,6 @@
+{
+  "name": "GAMING SOBUJ 2M — Official Esports Tournament",
+  "description": "Official squad registration portal and tournament administration dashboard for the GAMING SOBUJ 2M esports championship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
